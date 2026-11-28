@@ -1,0 +1,25 @@
+body{
+    background-color: black;
+    font-family: "cairo" , sans-serif;
+    text-align: center;
+}
+h1{
+    color: azure;
+    font-size: 36px;
+    text-decoration: underline;
+}
+h2{
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+p{
+    color: brown;
+    font-size: 20px;
+    line-height: 1.5;
+    width: 60%;
+    padding: 15px;
+    margin: 20px auto;
+    border: 2px solid blanchedalmond;
+    border-radius: 10px;
+    box-shadow: 0 2px gray;
+}
